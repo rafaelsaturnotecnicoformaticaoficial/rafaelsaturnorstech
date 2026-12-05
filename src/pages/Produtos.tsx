@@ -5,6 +5,7 @@ import { supabase } from "@/integrations/supabase/client";
 import Header from "@/components/Header";
 import logo from "@/assets/logo.png";
 import Footer from "@/components/Footer";
+import Payment from "@/components/Payment";
 import PartnersCarousel from "@/components/PartnersCarousel";
 import { OpenStatusBadge } from "@/components/OpenStatus";
 import ProductsSeo from "@/components/ProductsSeo";
@@ -108,6 +109,7 @@ const Produtos = ({ embedded = false }: { embedded?: boolean }) => {
           })}
         </div>
       </main>
+      {!embedded && <Payment />}
       {!embedded && <PartnersCarousel />}
       {!embedded && <Footer />}
       {open && <AddDialog item={open} price={prices?.get(open.id) ?? 0} variants={variants?.filter(v => v.item_id === open.id) ?? []} ready={!user || (!!variants && !!prices)} logged={!!user} holidays={sched.data?.holidays} onClose={() => setOpen(null)} />}
