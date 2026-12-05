@@ -24,6 +24,7 @@ export type Database = {
           position: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           active?: boolean
           ad_code: string
@@ -53,6 +54,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           clicks?: number
           code: string
@@ -90,6 +92,7 @@ export type Database = {
           service_value: number
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           affiliate_contact?: string | null
           affiliate_name: string
@@ -148,6 +151,7 @@ export type Database = {
           sort_order: number
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           active?: boolean
           affiliate_link: string
@@ -185,6 +189,7 @@ export type Database = {
           updated_at: string
           whatsapp: string
         }
+        ComputedFields: never
         Insert: {
           channel?: string | null
           city?: string | null
@@ -227,6 +232,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           customer_name?: string | null
@@ -281,6 +287,7 @@ export type Database = {
           slot_date: string
           slot_time: string | null
         }
+        ComputedFields: never
         Insert: {
           id?: string
           reason?: string | null
@@ -300,6 +307,7 @@ export type Database = {
           slots: string[]
           weekday: number
         }
+        ComputedFields: never
         Insert: {
           slots?: string[]
           weekday: number
@@ -331,6 +339,7 @@ export type Database = {
           stock: number | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           accepts_files?: boolean
           active?: boolean
@@ -386,6 +395,7 @@ export type Database = {
           item_id: string
           price_cents: number
         }
+        ComputedFields: never
         Insert: {
           item_id: string
           price_cents?: number
@@ -412,6 +422,7 @@ export type Database = {
           price_cents: number
           sort_order: number
         }
+        ComputedFields: never
         Insert: {
           id?: string
           item_id: string
@@ -443,6 +454,7 @@ export type Database = {
           name: string
           sort_order: number
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -467,6 +479,7 @@ export type Database = {
           read: boolean
           whatsapp: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email: string
@@ -493,6 +506,7 @@ export type Database = {
           id: string
           name: string
         }
+        ComputedFields: never
         Insert: {
           holiday_date: string
           id?: string
@@ -516,6 +530,7 @@ export type Database = {
           service_value: number
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           client_user_id: string
           created_at?: string
@@ -548,6 +563,7 @@ export type Database = {
           path: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           file_name: string
@@ -578,7 +594,7 @@ export type Database = {
       }
       order_items: {
         Row: {
-          custom_data: Json
+          custom_data: NonNullable<Json>
           deadline_text: string | null
           id: string
           item_id: string | null
@@ -588,8 +604,9 @@ export type Database = {
           quantity: number
           unit_price_cents: number
         }
+        ComputedFields: never
         Insert: {
-          custom_data?: Json
+          custom_data?: NonNullable<Json>
           deadline_text?: string | null
           id?: string
           item_id?: string | null
@@ -600,7 +617,7 @@ export type Database = {
           unit_price_cents: number
         }
         Update: {
-          custom_data?: Json
+          custom_data?: NonNullable<Json>
           deadline_text?: string | null
           id?: string
           item_id?: string | null
@@ -648,6 +665,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           city?: string | null
           created_at?: string
@@ -697,6 +715,7 @@ export type Database = {
           path: string
           session_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -722,6 +741,7 @@ export type Database = {
           updated_at: string
           website_url: string
         }
+        ComputedFields: never
         Insert: {
           active?: boolean
           created_at?: string
@@ -759,6 +779,7 @@ export type Database = {
           updated_at: string
           whatsapp: string
         }
+        ComputedFields: never
         Insert: {
           color_frente?: number[]
           color_frente_verso?: number[]
@@ -806,6 +827,7 @@ export type Database = {
           user_id: string
           whatsapp: string | null
         }
+        ComputedFields: never
         Insert: {
           address?: string | null
           city?: string | null
@@ -849,6 +871,7 @@ export type Database = {
           used_order_id: string | null
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -892,6 +915,7 @@ export type Database = {
           quantity: number
           unit_price_cents: number
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -952,6 +976,7 @@ export type Database = {
           updated_at: string
           user_id: string | null
         }
+        ComputedFields: never
         Insert: {
           address: string
           address_complement?: string | null
@@ -1019,6 +1044,7 @@ export type Database = {
           weight_g: number
           width_cm: number
         }
+        ComputedFields: never
         Insert: {
           active?: boolean
           created_at?: string
@@ -1059,6 +1085,7 @@ export type Database = {
           path: string
           session_id: string
         }
+        ComputedFields: never
         Insert: {
           last_seen?: string
           path: string
@@ -1081,6 +1108,7 @@ export type Database = {
           pickup: string
           whatsapp: string
         }
+        ComputedFields: never
         Insert: {
           city?: string
           company?: string
@@ -1112,6 +1140,7 @@ export type Database = {
           updated_at: string
           website_url: string
         }
+        ComputedFields: never
         Insert: {
           active?: boolean
           created_at?: string
@@ -1140,6 +1169,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           id?: string
           role: Database["public"]["Enums"]["app_role"]
@@ -1173,8 +1203,8 @@ export type Database = {
       }
       increment_affiliate_click: { Args: { _code: string }; Returns: undefined }
       management_report: { Args: { _from: string; _to: string }; Returns: Json }
-      my_discount: { Args: never; Returns: Json }
-      my_referral_code: { Args: never; Returns: string }
+      my_discount: { Args: Record<PropertyKey, never>; Returns: Json }
+      my_referral_code: { Args: Record<PropertyKey, never>; Returns: string }
       record_site_visit: {
         Args: { _path: string; _session: string; _view?: boolean }
         Returns: undefined
